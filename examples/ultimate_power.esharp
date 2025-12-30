@@ -1,0 +1,31 @@
+// e# Ultimate Power: AI + Multi-threading + Smart Pointers
+import std.ai;
+import std.thread;
+import std.ptr;
+
+void* ai_task(void* arg) {
+    log("AI Task running in a separate thread...");
+    var t1 = esharp_ai_create_tensor(100, 100);
+    var t2 = esharp_ai_create_tensor(100, 100);
+    var res = esharp_ai_create_tensor(100, 100);
+    
+    esharp_ai_matmul(t1, t2, res);
+    log("AI Matrix Multiplication completed!");
+    
+    esharp_ai_free_tensor(t1);
+    esharp_ai_free_tensor(t2);
+    esharp_ai_free_tensor(res);
+    return NULL;
+}
+
+int main() {
+    // Multi-threading
+    var thread = esharp_thread_create(ai_task, NULL);
+    
+    // Smart Pointers (C++ style)
+    // SharedPtr<int> myPtr = make_shared_ptr<int>(100);
+    
+    esharp_thread_join(thread);
+    log("All tasks finished. e# is unstoppable.");
+    return 0;
+}

@@ -8,7 +8,10 @@ void generate_c_code(const char* esharp_source, const char* output_file) {
     fprintf(out, "#include <stdio.h>\n");
     fprintf(out, "#include <stdlib.h>\n");
     fprintf(out, "#include \"include/esharp_gui.h\"\n");
-    fprintf(out, "#include \"include/esharp_net.h\"\n\n");
+    fprintf(out, "#include \"include/esharp_net.h\"\n");
+    fprintf(out, "#include \"include/esharp_thread.h\"\n");
+    fprintf(out, "#include \"include/esharp_ptr.h\"\n");
+    fprintf(out, "#include \"include/esharp_ai.h\"\n\n");
     
     // Simple translation logic for demonstration
     // In a real compiler, this would traverse the AST
