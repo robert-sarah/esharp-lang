@@ -15,10 +15,25 @@
 - **High Complexity**: Support for advanced metaprogramming and low-level optimizations.
 - **C17 Compatibility**: Designed to be as complete as the C17 standard.
 
+## e# Studio (IDE)
+The project now includes **e# Studio**, a professional IDE built with Qt5.
+- **Code Editor**: With integrated compilation.
+- **Output Console**: Real-time feedback from the compiler and your app.
+- **One-Click Run**: Compile and execute your e# code instantly.
+
+To build the IDE:
+```bash
+cd ide
+qmake
+make
+./esharp_studio
+```
+
 ## Getting Started
 ### Prerequisites
 - GCC (GNU Compiler Collection)
 - Make
+- Qt5 Development Tools (`qtbase5-dev`)
 
 ### Building the Compiler
 ```bash
