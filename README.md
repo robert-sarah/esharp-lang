@@ -1,0 +1,40 @@
+# e# (e-sharp) Programming Language
+
+**e#** is a powerful, C-like programming language designed to bridge the gap between high-level simplicity and low-level complexity. It is implemented in C and transpiles to C for maximum performance and portability.
+
+## Features
+- **C-like Syntax**: Familiar braces and semicolons.
+- **Static Typing**: Robust type system.
+- **Manual Memory Management**: Full control over pointers and allocation.
+- **High Complexity**: Support for advanced metaprogramming and low-level optimizations.
+- **C17 Compatibility**: Designed to be as complete as the C17 standard.
+
+## Getting Started
+### Prerequisites
+- GCC (GNU Compiler Collection)
+- Make
+
+### Building the Compiler
+```bash
+make
+```
+
+### Compiling e# Code
+```bash
+./esharp examples/complex_test.esharp
+./output
+```
+
+## Example
+```esharp
+int main() {
+    int* ptr = alloc(int, 5);
+    *ptr = 42;
+    print(*ptr);
+    free(ptr);
+    return 0;
+}
+```
+
+## License
+MIT License

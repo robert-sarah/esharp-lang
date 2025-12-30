@@ -1,0 +1,26 @@
+// e# Complex Test Program
+import std.io;
+import std.mem;
+
+int main() {
+    // Simple part
+    int x = 10;
+    int y = 20;
+    int sum = x + y;
+    
+    // Complex part: Pointer arithmetic and manual memory
+    int* data = alloc(int, 10);
+    for(int i = 0; i < 10; i++) {
+        *(data + i) = i * 10;
+    }
+    
+    // Complex macro-like logging
+    log("Processing data...");
+    
+    for(int i = 0; i < 10; i++) {
+        print(*(data + i));
+    }
+    
+    free(data);
+    return 0;
+}
