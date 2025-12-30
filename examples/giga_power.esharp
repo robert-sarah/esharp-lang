@@ -1,0 +1,24 @@
+// e# Giga Power Example: GUI + Network + POO
+import std.gui;
+import std.net;
+
+class MyGigaApp {
+    void start() {
+        // GUI Creation
+        var win = esharp_create_window("e# Giga App", 800, 600);
+        esharp_create_button(win, "Click Me!", 100, 100);
+        esharp_window_show(win);
+        
+        // Network Server Start
+        log("Starting Giga Server on port 8080...");
+        int server = esharp_net_create_server(8080);
+        
+        esharp_run_app();
+    }
+}
+
+int main() {
+    MyGigaApp app;
+    app.start();
+    return 0;
+}

@@ -3,6 +3,9 @@
 **e#** is a powerful, C-like programming language designed to bridge the gap between high-level simplicity and low-level complexity. It is implemented in C and transpiles to C for maximum performance and portability.
 
 ## Features
+- **Giga Power GUI**: Native Qt integration for professional desktop apps.
+- **Advanced Networking**: Built-in TCP/UDP socket support for high-performance servers.
+- **POO Support**: Classes, inheritance, and namespaces for modern software architecture.
 - **C-like Syntax**: Familiar braces and semicolons.
 - **Static Typing**: Robust type system.
 - **Manual Memory Management**: Full control over pointers and allocation.
